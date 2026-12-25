@@ -1,0 +1,26 @@
+{
+  "scalar": {
+    "centre": "13/20",
+    "radius": "3/20",
+    "target": "9/10",
+    "nearest": "4/5",
+    "distance": "1/10",
+    "singular_limit": "1/2"
+  },
+  "complex": {
+    "det_A": "120/481",
+    "det_R": "37/6144",
+    "columns": 3,
+    "noncommuting": true,
+    "bad_conjugation_detected": true
+  },
+  "lines": {
+    "observed_row_one": "sqrt(10)/20",
+    "observed_row_two": "0",
+    "cases": 15,
+    "minimum_at_four_fifths": "sqrt(10)/20",
+    "squared_minimum": "1/40",
+    "critical_extra_rotation_cosine": "24/25"
+  },
+  "status": "PASS"
+}

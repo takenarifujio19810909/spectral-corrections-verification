@@ -1,0 +1,45 @@
+{
+  "triangular": {
+    "fixed": 2,
+    "free": 2,
+    "cap_squared": "15/2",
+    "infeasible_margin_at_7": "-1"
+  },
+  "same_point": {
+    "1/2": {
+      "contraction_determinant": "11/64",
+      "exact_feasibility": true,
+      "necessary_gap_only": true
+    },
+    "3/5": {
+      "contraction_determinant": "0",
+      "exact_feasibility": true,
+      "necessary_gap_only": true
+    },
+    "4/5": {
+      "contraction_determinant": "-7/16",
+      "exact_feasibility": false,
+      "necessary_gap_only": true
+    },
+    "1": {
+      "contraction_determinant": "-1",
+      "exact_feasibility": false,
+      "necessary_gap_only": false
+    }
+  },
+  "cone": {
+    "25/32": {
+      "det_slack": "2/11",
+      "criterion": "-2/135"
+    },
+    "27/32": {
+      "det_slack": "0",
+      "criterion": "0"
+    },
+    "7/8": {
+      "det_slack": "-1/8",
+      "criterion": "1/135"
+    }
+  },
+  "status": "PASS"
+}

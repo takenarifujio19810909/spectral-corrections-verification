@@ -1,0 +1,51 @@
+Fujio Research Verification and Rights Reservation License v1.0 (FRVRL-1.0)
+
+Copyright © 2026 Takenari Fujio. All rights reserved except as expressly granted below.
+
+1. Scope
+
+This license applies to the copyright-protected software, computational certificates, research data, figures, tables, and documentation in this repository for which the licensor holds the necessary rights.
+
+2. Permitted academic and verification uses
+
+Permission is granted, free of charge, on a worldwide and non-exclusive basis, to access, download, inspect, reproduce, and execute the licensed materials for non-commercial academic research, education, peer review, computational reproducibility, and independent mathematical verification.
+
+Unmodified copies may be redistributed for these purposes, provided that all copyright notices, attribution requirements, and license terms are retained.
+
+3. Freedom of independent scientific assessment
+
+Researchers may independently examine, reproduce, evaluate, criticise, or challenge the reported mathematical and computational results. They may develop independent verification programs and publish their findings, including negative results, discrepancies, and counterexamples, without prior approval from the licensor.
+
+Publication of independent verification results in scholarly journals is permitted, including journals operated by commercial academic publishers.
+
+4. Attribution and version integrity
+
+Publications relying on the licensed materials shall provide appropriate attribution to Takenari Fujio and cite the relevant Zenodo DOI and repository version.
+
+The original computational witnesses, source files, and verification records must not be misrepresented as modified or independently generated results.
+
+5. Restrictions
+
+Except as permitted by applicable law, modification, adaptation, redistribution of modified materials, commercial exploitation, incorporation into commercial products or services, and sublicensing of the licensed materials require prior written permission from the licensor.
+
+6. Reservation of rights
+
+No ownership of intellectual property is transferred under this license. All rights not expressly granted are reserved. No patent license is granted by implication or otherwise.
+
+This license does not restrict mathematical ideas, facts, independently developed methods, or other material outside the scope of applicable intellectual property rights.
+
+7. Third-party materials and statutory rights
+
+Third-party materials remain subject to their respective licenses and rights. Nothing in this license overrides applicable statutory exceptions or limitations to copyright.
+
+8. Disclaimer
+
+The materials are provided as is, without warranty of any kind. The availability of computational certificates does not itself constitute independent mathematical validation or a guarantee of correctness.
+
+9. Additional permissions
+
+Requests for commercial use, modification, or other uses beyond the scope of this license should be directed to the licensor through the contact information associated with the repository record.
+
+Repository DOI: See the version-specific Zenodo record when available.
+
+Licensor: Takenari Fujio, Independent Researcher, Japan.

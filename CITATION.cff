@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite Takenari Fujio, this software version and its Zenodo DOI when available. Terms in LICENSE.txt."
+type: software
+title: "Spectral corrections by a common accretive operator with uncertain input directions — verification software"
+version: "1.0.0"
+authors:
+  - family-names: Fujio
+    given-names: Takenari
